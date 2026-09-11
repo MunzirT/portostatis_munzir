@@ -20,16 +20,16 @@
                     <!-- (Deployment In Progress) -->
                 <span class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-xs font-extrabold bg-red-50 text-red-600 border border-red-200/80 uppercase tracking-wider mb-6 shadow-xs">
                     <span class="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span>
-                    Deployment In Progress
+                    <span data-id="Deployment Sedang Berlangsung">Deployment In Progress</span>
                 </span>
 
                     <!-- Title -->
                     <h1 class="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                        Under Maintenance.
+                        <span data-id="Sedang Dalam Pemeliharaan.">Under Maintenance.</span>
                     </h1>
 
                     <!-- Subtitle / Explanation -->
-                    <p class="mt-6 text-xl text-slate-500 leading-relaxed max-w-xl">
+                    <p class="mt-6 text-xl text-slate-500 leading-relaxed max-w-xl" data-id="Portal kontak ini sedang dalam proses setup infrastruktur. Sementara itu, silakan hubungi langsung melalui email atau tautan sosial di bawah.">
                         This contact portal is currently under active infrastructure setup. In the meantime, feel free to reach out directly via email or social links below.
                     </p>
                 </header>
@@ -61,26 +61,26 @@
                 <input type="hidden" name="_captcha" value="false">
 
                 <p class="flex flex-col space-y-2.5">
-                    <label for="name" class="text-base font-bold text-slate-800">Your Name</label>
+                    <label for="name" class="text-base font-bold text-slate-800" data-id="Nama Anda">Your Name</label>
                     <input type="text" id="name" name="name" required placeholder="John Doe"
                         class="w-full px-5 py-4 bg-white border border-slate-200 rounded-xl text-base font-medium placeholder-slate-400 focus:outline-hidden focus:border-blue-600 focus:ring-4 focus:ring-blue-100 transition-all">
                 </p>
 
                 <p class="flex flex-col space-y-2.5">
-                    <label for="email" class="text-base font-bold text-slate-800">Email Address</label>
+                    <label for="email" class="text-base font-bold text-slate-800" data-id="Alamat Email">Email Address</label>
                     <input type="email" id="email" name="email" required placeholder="john@example.com"
                         class="w-full px-5 py-4 bg-white border border-slate-200 rounded-xl text-base font-medium placeholder-slate-400 focus:outline-hidden focus:border-blue-600 focus:ring-4 focus:ring-blue-100 transition-all">
                 </p>
 
                 <p class="flex flex-col space-y-2.5">
-                    <label for="message" class="text-base font-bold text-slate-800">Message</label>
+                    <label for="message" class="text-base font-bold text-slate-800" data-id="Pesan">Message</label>
                     <textarea id="message" name="message" rows="5" required placeholder="Describe your project or inquiry in detail..."
                         class="w-full px-5 py-4 bg-white border border-slate-200 rounded-xl text-base font-medium placeholder-slate-400 focus:outline-hidden focus:border-blue-600 focus:ring-4 focus:ring-blue-100 transition-all resize-none"></textarea>
                 </p>
 
                 <footer class="pt-2">
                     <button type="submit"
-                        class="w-full py-4 px-6 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-base shadow-lg shadow-blue-600/10 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                        class="w-full py-4 px-6 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-base shadow-lg shadow-blue-600/10 transition-all transform hover:-translate-y-0.5 cursor-pointer" data-id="Kirim Pesan">
                         Send Message
                     </button>
                 </footer>

@@ -18,7 +18,7 @@
         <!-- Breadcrumb Navigation -->
         <nav aria-label="Breadcrumb" class="mb-8">
             <a href="../index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">
-                &larr; Back to Overview
+                <span data-id="&larr; Kembali ke Beranda">&larr; Back to Overview</span>
             </a>
         </nav>
 
@@ -31,7 +31,7 @@
                 <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
                     VMware ESXi &amp; Enterprise Server Building
                 </h1>
-                <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-3xl">
+                <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-3xl" data-id="Deployment server fisik full-stack, perakitan hardware, konfigurasi RAID controller, dan setup virtualisasi VMware ESXi / vCenter untuk lingkungan enterprise high-availability.">
                     Full-stack physical server deployment, hardware assembly, RAID controller configuration, and VMware ESXi / vCenter virtualization setup for high-availability enterprise environments.
                 </p>
             </header>
@@ -39,9 +39,9 @@
             <!-- Feature Showcase Card -->
             <section class="relative mb-16 rounded-3xl overflow-hidden bg-slate-900 border border-slate-800 p-8 sm:p-12 text-white shadow-xl">
                 <div class="max-w-3xl space-y-4">
-                    <span class="px-3 py-1 bg-blue-600/30 text-blue-400 border border-blue-500/30 font-bold text-xs rounded-md uppercase tracking-wider">High Availability Virtualization</span>
-                    <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">Standardized Baremetal &amp; Hypervisor Integration</h2>
-                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <span class="px-3 py-1 bg-blue-600/30 text-blue-400 border border-blue-500/30 font-bold text-xs rounded-md uppercase tracking-wider" data-id="Virtualisasi High Availability">High Availability Virtualization</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight" data-id="Integrasi Baremetal &amp; Hypervisor Terstandarisasi">Standardized Baremetal &amp; Hypervisor Integration</h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-id="Membangun infrastruktur server fisik dari nol. Berfokus pada RAID array optimal, daya tahan SSD enterprise high DWPD, manajemen iDRAC/out-of-band, dan orkestrasi cluster VMware vSphere.">
                         Building physical server infrastructure from ground up. Focusing on optimal RAID arrays, high DWPD enterprise SSD endurance, iDRAC/out-of-band management, and VMware vSphere cluster orchestration.
                     </p>
                 </div>
@@ -57,13 +57,13 @@
                     <article class="space-y-4">
                         <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-3">
                             <span class="w-8 h-1 bg-blue-600 rounded-full inline-block" aria-hidden="true"></span>
-                            Project Overview
+                            <span data-id="Ikhtisar Proyek">Project Overview</span>
                         </h2>
                         <section class="prose prose-slate max-w-none text-slate-600 leading-relaxed text-base space-y-4">
-                            <p>
+                            <p data-id="Proyek ini mencakup siklus lengkap perakitan server baremetal, setup storage array, dan deployment hypervisor. Dirancang untuk memenuhi SLA enterprise yang ketat, infrastruktur ini menyediakan efisiensi komputasi maksimal, fault tolerance, dan live migration VM yang mulus.">
                                 This project covers the complete lifecycle of baremetal server assembly, storage array setup, and hypervisor deployment. Designed to meet strict enterprise SLAs, the infrastructure provides maximum compute efficiency, fault tolerance, and seamless VM live migration.
                             </p>
-                            <p>
+                            <p data-id="Fase implementasi kunci berfokus pada stabilitas level hardware sebelum deploy &lt;strong&gt;VMware ESXi&lt;/strong&gt; dan &lt;strong&gt;vCenter Server Appliance (VCSA)&lt;/strong&gt; untuk manajemen cluster terpusat:">
                                 Key implementation phases focus on hardware-level stability before deploying **VMware ESXi** and **vCenter Server Appliance (VCSA)** for centralized cluster management:
                             </p>
                             <ul class="list-disc pl-5 space-y-2 font-medium text-slate-700">
@@ -76,23 +76,23 @@
 
                     <!-- Key Implementation Highlights -->
                     <article class="space-y-4 pt-4">
-                        <h3 class="text-xl font-bold text-slate-900">Key Implementation Highlights</h3>
+                        <h3 class="text-xl font-bold text-slate-900" data-id="Sorotan Implementasi Utama">Key Implementation Highlights</h3>
                         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0">
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#128451;&#65039; Baremetal &amp; RAID Setup</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Configured hardware RAID controllers with write-back cache, drive patrol reads, and enterprise SSD wear-leveling protection.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Mengonfigurasi hardware RAID controller dengan write-back cache, drive patrol reads, dan proteksi wear-leveling SSD enterprise.">Configured hardware RAID controllers with write-back cache, drive patrol reads, and enterprise SSD wear-leveling protection.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#9729;&#65039; VMware vSphere Infrastructure</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Deployed ESXi hypervisors joined to vCenter Server for HA (High Availability) and vMotion resource balancing.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Mendeploy hypervisor ESXi yang tergabung ke vCenter Server untuk HA (High Availability) dan balancing resource vMotion.">Deployed ESXi hypervisors joined to vCenter Server for HA (High Availability) and vMotion resource balancing.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#127760; Virtual Networking &amp; VLANs</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Set up isolated virtual port groups, NIC teaming, and trunk lines for management, vMotion, and production traffic.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Menyiapkan virtual port group terisolasi, NIC teaming, dan trunk line untuk traffic manajemen, vMotion, dan produksi.">Set up isolated virtual port groups, NIC teaming, and trunk lines for management, vMotion, and production traffic.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#128274; Remote Management &amp; Security</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Secured iDRAC / OOB management interfaces and configured lockdown modes for hardened host security.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Mengamankan antarmuka manajemen iDRAC / OOB dan mengonfigurasi lockdown mode untuk keamanan host yang diperkuat.">Secured iDRAC / OOB management interfaces and configured lockdown modes for hardened host security.</p>
                             </li>
                         </ul>
                     </article>
@@ -101,27 +101,27 @@
                     <section class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
                         <article class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs">
                             <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2 mb-4">
-                                <span aria-hidden="true">&#9881;&#65039;</span> Hardware &amp; Storage
+                                <span aria-hidden="true">&#9881;&#65039;</span> <span data-id="Hardware &amp; Storage">Hardware &amp; Storage</span>
                             </h3>
                             <dl class="space-y-3 text-xs font-bold">
                                 <div class="flex justify-between border-b border-slate-100 pb-2">
-                                    <dt class="text-slate-500">DRIVE ENDURANCE</dt>
-                                    <dd class="text-slate-900 font-extrabold">3 DWPD Enterprise SSD</dd>
+                                    <dt class="text-slate-500" data-id="DAYA TAHAN DRIVE">DRIVE ENDURANCE</dt>
+                                    <dd class="text-slate-900 font-extrabold" data-id="SSD Enterprise 3 DWPD">3 DWPD Enterprise SSD</dd>
                                 </div>
                                 <div class="flex justify-between border-b border-slate-100 pb-2">
-                                    <dt class="text-slate-500">RAID ARRAYS</dt>
+                                    <dt class="text-slate-500" data-id="RAID ARRAY">RAID ARRAYS</dt>
                                     <dd class="text-slate-900 font-extrabold">RAID 1, RAID 5, RAID 10</dd>
                                 </div>
                                 <div class="flex justify-between">
-                                    <dt class="text-slate-500">REMOTE MGMT</dt>
-                                    <dd class="text-blue-600 font-extrabold">iDRAC Console / OOB</dd>
+                                    <dt class="text-slate-500" data-id="MANAJEMEN REMOTE">REMOTE MGMT</dt>
+                                    <dd class="text-blue-600 font-extrabold" data-id="Konsol iDRAC / OOB">iDRAC Console / OOB</dd>
                                 </div>
                             </dl>
                         </article>
 
                         <article class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs">
                             <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2 mb-4">
-                                <span aria-hidden="true">&lt;&gt;</span> Core Software Stack
+                                <span aria-hidden="true">&lt;&gt;</span> <span data-id="Software Stack Inti">Core Software Stack</span>
                             </h3>
                             <ul class="flex flex-wrap gap-2 list-none p-0">
                                 <li class="px-2.5 py-1 bg-slate-100 border border-slate-200 text-slate-700 rounded-md text-xs font-bold">VMware ESXi</li>
@@ -137,11 +137,11 @@
                 <!-- Right Sidebar: Technical Specifications -->
                 <aside class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs space-y-6 lg:sticky lg:top-28">
                     <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider">
-                        Technical Specifications
+                        <span data-id="Spesifikasi Teknis">Technical Specifications</span>
                     </h3>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Virtualization Platform</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Platform Virtualisasi">Virtualization Platform</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">VMware ESXi 7.0/8.0</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">vCenter Server</li>
@@ -149,7 +149,7 @@
                     </section>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Server Hardware</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Hardware Server">Server Hardware</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Enterprise Rack Servers</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Dell iDRAC</li>
@@ -157,7 +157,7 @@
                     </section>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Storage Technologies</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Teknologi Storage">Storage Technologies</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Hardware RAID</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Enterprise SSDs</li>
@@ -168,7 +168,7 @@
                     <hr class="border-slate-100">
 
                     <a href="mailto:munzirt07@gmail.com" class="w-full py-3.5 px-4 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors">
-                        <span aria-hidden="true">&#9993;&#65039;</span> Discuss Infrastructure Architecture
+                        <span aria-hidden="true">&#9993;&#65039;</span> <span data-id="Diskusi Arsitektur Infrastruktur">Discuss Infrastructure Architecture</span>
                     </a>
                 </aside>
 

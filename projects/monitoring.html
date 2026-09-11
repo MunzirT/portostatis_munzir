@@ -18,7 +18,7 @@
         <!-- Breadcrumb Navigation -->
         <nav aria-label="Breadcrumb" class="mb-8">
             <a href="../index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">
-                &larr; Back to Overview
+                <span data-id="&larr; Kembali ke Beranda">&larr; Back to Overview</span>
             </a>
         </nav>
 
@@ -31,7 +31,7 @@
                 <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
                     Integrated Monitoring Systems
                 </h1>
-                <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-3xl">
+                <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-3xl" data-id="Sistem monitoring telemetri skala besar yang dirancang untuk menjaga keandalan infrastruktur nasional. Mencakup Korlantas ERI, analitik EAVIS, situs ETLE terdistribusi, dan kesehatan cluster server real-time.">
                     A large-scale telemetry monitoring system designed to keep national infrastructure reliable. It covers Korlantas ERI, EAVIS analytics, distributed ETLE sites, and real-time server cluster health.
                 </p>
             </header>
@@ -109,13 +109,13 @@
                     <article class="space-y-4">
                         <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-3">
                             <span class="w-8 h-1 bg-blue-600 rounded-full inline-block" aria-hidden="true"></span>
-                            Project Overview
+                            <span data-id="Ikhtisar Proyek">Project Overview</span>
                         </h2>
                         <section class="prose prose-slate max-w-none text-slate-600 leading-relaxed text-base space-y-4">
-                            <p>
+                            <p data-id="Proyek ini berfokus pada perancangan dan deployment sistem monitoring telemetri lanjutan untuk jaringan skala besar dan infrastruktur server. Sistem mencegah downtime dengan mendeteksi dini masalah pada traffic jaringan, kapasitas storage LVM, dan kesehatan fisik server.">
                                 This project focuses on designing and deploying an advanced telemetry monitoring system for large-scale networks and server infrastructures. The system prevents downtime by detecting early issues in network traffic, LVM storage capacity, and server physical health.
                             </p>
-                            <p>
+                            <p data-id="Setup inti menggabungkan &lt;strong&gt;Paessler PRTG Network Monitor (Core &amp; Remote Probe)&lt;/strong&gt; untuk menangani ribuan sensor, dan &lt;strong&gt;Grafana&lt;/strong&gt; untuk dashboard visual level tinggi. Sistem memonitor beberapa sistem operasional kunci:">
                                 The core setup combines <strong>Paessler PRTG Network Monitor (Core &amp; Remote Probe)</strong> to handle thousands of sensors, and <strong>Grafana</strong> for high-level visual dashboards. It monitors several key operational systems:
                             </p>
                             <ul class="list-disc pl-5 space-y-2 font-medium text-slate-700">
@@ -128,23 +128,23 @@
 
                     <!-- Key Implementation Highlights -->
                     <article class="space-y-4 pt-4">
-                        <h3 class="text-xl font-bold text-slate-900">Key Implementation Highlights</h3>
+                        <h3 class="text-xl font-bold text-slate-900" data-id="Sorotan Implementasi Utama">Key Implementation Highlights</h3>
                         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0">
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#128225; Multi-Probe PRTG Deployment</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Configured PRTG Core and Remote Probes to manage 5,000+ to 10,000+ active sensors efficiently without overloading the main engine.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Mengonfigurasi PRTG Core dan Remote Probe untuk mengelola 5.000+ hingga 10.000+ sensor aktif secara efisien tanpa membebani engine utama.">Configured PRTG Core and Remote Probes to manage 5,000+ to 10,000+ active sensors efficiently without overloading the main engine.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#128202; Grafana Dashboards</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Transformed raw logs and metrics into clean, easy-to-read executive dashboards for both technical teams and management.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Mengubah log mentah dan metrik menjadi dashboard eksekutif yang rapi dan mudah dibaca untuk tim teknis maupun manajemen.">Transformed raw logs and metrics into clean, easy-to-read executive dashboards for both technical teams and management.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#9881;&#65039; Custom Telemetry &amp; Alerts</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Set up automatic alerts based on custom thresholds to resolve node issues before public services are affected.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Menyiapkan alert otomatis berdasarkan threshold kustom untuk menyelesaikan masalah node sebelum layanan publik terdampak.">Set up automatic alerts based on custom thresholds to resolve node issues before public services are affected.</p>
                             </li>
                             <li class="p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs">
                                 <h4 class="font-bold text-slate-900 text-sm mb-1">&#128274; Air-Gapped &amp; Secure Setup</h4>
-                                <p class="text-xs text-slate-500 leading-relaxed">Handled offline installation and package transfers via Secure Copy (SCP) in highly restricted network environments.</p>
+                                <p class="text-xs text-slate-500 leading-relaxed" data-id="Menangani instalasi offline dan transfer paket via Secure Copy (SCP) di lingkungan jaringan yang sangat terbatas.">Handled offline installation and package transfers via Secure Copy (SCP) in highly restricted network environments.</p>
                             </li>
                         </ul>
                     </article>
@@ -153,27 +153,27 @@
                     <section class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
                         <article class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs">
                             <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2 mb-4">
-                                <span aria-hidden="true">&#128202;</span> Scale &amp; Metrics
+                                <span aria-hidden="true">&#128202;</span> <span data-id="Skala &amp; Metrik">Scale &amp; Metrics</span>
                             </h3>
                             <dl class="space-y-3 text-xs font-bold">
                                 <div class="flex justify-between border-b border-slate-100 pb-2">
-                                    <dt class="text-slate-500">ACTIVE PRTG SENSORS</dt>
-                                    <dd class="text-slate-900 font-extrabold">5,000+ Sensors</dd>
+                                    <dt class="text-slate-500" data-id="SENSOR PRTG AKTIF">ACTIVE PRTG SENSORS</dt>
+                                    <dd class="text-slate-900 font-extrabold" data-id="5.000+ Sensor">5,000+ Sensors</dd>
                                 </div>
                                 <div class="flex justify-between border-b border-slate-100 pb-2">
-                                    <dt class="text-slate-500">POLLING INTERVAL</dt>
-                                    <dd class="text-slate-900 font-extrabold">&lt; 60 Seconds</dd>
+                                    <dt class="text-slate-500" data-id="INTERVAL POLLING">POLLING INTERVAL</dt>
+                                    <dd class="text-slate-900 font-extrabold" data-id="&lt; 60 Detik">&lt; 60 Seconds</dd>
                                 </div>
                                 <div class="flex justify-between">
-                                    <dt class="text-slate-500">SYSTEM AVAILABILITY</dt>
-                                    <dd class="text-emerald-600 font-extrabold">99.9% High Reliability</dd>
+                                    <dt class="text-slate-500" data-id="KETERSEDIAAN SISTEM">SYSTEM AVAILABILITY</dt>
+                                    <dd class="text-emerald-600 font-extrabold" data-id="99,9% Reliabilitas Tinggi">99.9% High Reliability</dd>
                                 </div>
                             </dl>
                         </article>
 
                         <article class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs">
                             <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2 mb-4">
-                                <span aria-hidden="true">&lt;&gt;</span> Core Environment
+                                <span aria-hidden="true">&lt;&gt;</span> <span data-id="Lingkungan Inti">Core Environment</span>
                             </h3>
                             <ul class="flex flex-wrap gap-2 list-none p-0">
                                 <li class="px-2.5 py-1 bg-slate-100 border border-slate-200 text-slate-700 rounded-md text-xs font-bold">Linux Debian / Ubuntu</li>
@@ -190,11 +190,11 @@
                 <!-- Right Sidebar: Technical Specifications -->
                 <aside class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-2xs space-y-6 lg:sticky lg:top-28">
                     <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider">
-                        Technical Specifications
+                        <span data-id="Spesifikasi Teknis">Technical Specifications</span>
                     </h3>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Monitoring Engine</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Engine Monitoring">Monitoring Engine</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Paessler PRTG Core</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">PRTG Remote Probe</li>
@@ -202,7 +202,7 @@
                     </section>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Data Visualization</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Visualisasi Data">Data Visualization</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Grafana</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">Custom PRTG Maps</li>
@@ -210,7 +210,7 @@
                     </section>
 
                     <section class="space-y-2">
-                        <h4 class="text-xs font-bold text-slate-900">Target Ecosystems</h4>
+                        <h4 class="text-xs font-bold text-slate-900" data-id="Ekosistem Target">Target Ecosystems</h4>
                         <ul class="flex flex-wrap gap-1.5 list-none p-0">
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">ERI Korlantas Devices</li>
                             <li class="px-2.5 py-1 bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold rounded">EAVIS Korlantas</li>
@@ -232,7 +232,7 @@
                     <hr class="border-slate-100">
 
                     <a href="mailto:munzirt07@gmail.com" class="w-full py-3.5 px-4 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors">
-                        <span aria-hidden="true">&#9993;&#65039;</span> Inquire Technical Architecture
+                        <span aria-hidden="true">&#9993;&#65039;</span> <span data-id="Tanya Arsitektur Teknis">Inquire Technical Architecture</span>
                     </a>
                 </aside>
 
