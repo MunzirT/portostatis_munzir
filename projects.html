@@ -64,96 +64,85 @@
             </article>
         </section>
 
-        <!-- 2. PORTFOLIO CARDS ASYMMETRIC GRID -->
+        <!-- 2. PORTFOLIO CARDS GRID -->
         <section class="py-16 bg-white border-t border-slate-100">
-            <ul class="max-w-7xl mx-auto px-4 sm:px-8 grid gap-8 md:grid-cols-3 list-none">
+            <ul class="max-w-7xl mx-auto px-4 sm:px-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 list-none">
 
-                <!-- PROJECT CARD 1: VM Infrastructure -->
-                <li class="bg-slate-50/60 p-8 rounded-2xl border border-slate-200/80 shadow-xs md:col-span-2 flex flex-col justify-between hover:shadow-md transition-shadow duration-300">
-                    <article class="flex flex-col justify-between h-full">
-                        <header>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-2">&#128193; Systems Engineering</span>
-                                <span class="px-3 py-1 bg-cyan-100 text-cyan-700 text-xs font-bold rounded-md">Deployed</span>
-                            </div>
-                            <h3 class="text-2xl font-bold text-slate-900">VM Infrastructure</h3>
-                            <p class="mt-4 text-lg leading-relaxed text-slate-500">Specialized in deploying robust infrastructure on VMware ESXi and Proxmox VE. Experienced in setting up diverse OS environments including Debian, Ubuntu, CentOS, and Windows Server with high-availability clustering.</p>
-                        </header>
-
-                        <footer class="mt-8">
-                            <div class="flex flex-wrap gap-2 text-xs font-bold text-slate-500 mb-6">
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">VMware ESXi</span>
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Proxmox VE</span>
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Linux/Windows</span>
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Clustering</span>
-                            </div>
-                            <a href="#" class="text-base font-bold text-blue-600 hover:text-blue-500 flex items-center gap-1">View Case Study <span aria-hidden="true">&rarr;</span></a>
+                <!-- PROJECT CARD 1: KSEMA by PT Equnix -->
+                <li class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-2xs group hover:shadow-md transition-shadow">
+                    <a href="projects/ksema.html" class="flex flex-col justify-between h-full">
+                        <article>
+                            <figure class="h-48 bg-slate-900 m-0 relative overflow-hidden">
+                                <img src="images/KSEMA-2.jpg" alt="KSEMA System Architecture" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 left-4 px-2.5 py-1 bg-white/90 border border-slate-200 text-[10px] font-bold text-slate-700 rounded uppercase tracking-wider">DEPLOYED</span>
+                            </figure>
+                            <section class="p-6">
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">KSEMA by PT Equnix</h3>
+                                <p class="mt-2 text-sm text-slate-500 leading-relaxed">Responsible for baremetal hardware setup and Thales HSM appliance installation, ensuring full readiness for Post-Quantum cryptographic encryption and KMS services.</p>
+                            </section>
+                        </article>
+                        <footer class="p-6 pt-0 border-t border-slate-50 mt-4 flex justify-between items-center text-xs font-bold text-slate-400">
+                            <span>Systems Tech</span>
+                            <span class="text-blue-600 font-bold group-hover:translate-x-1 transition-transform flex items-center gap-1">View Case Study &rarr;</span>
                         </footer>
-                    </article>
+                    </a>
                 </li>
 
-                <!-- PROJECT CARD 2: PRTG Dashboard -->
-                <li class="bg-slate-50/60 p-8 rounded-2xl border border-slate-200/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow duration-300">
-                    <article class="flex flex-col justify-between h-full">
-                        <header>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">&#128202; Monitoring</span>
-                                <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-md">Active</span>
-                            </div>
-                            <h3 class="text-2xl font-bold text-slate-900">PRTG Dashboard</h3>
-                            <p class="mt-4 text-base leading-relaxed text-slate-500">Comprehensive network monitoring and real-time alerts for critical infrastructure using PRTG.</p>
-                        </header>
-
-                        <footer class="mt-8">
-                            <div class="flex flex-wrap gap-2 text-xs font-bold text-slate-500 mb-6">
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">PRTG</span>
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Networking</span>
-                            </div>
-                            <a href="#" class="text-base font-bold text-blue-600 hover:text-blue-500">Explore Code</a>
+                <!-- PROJECT CARD 2: Integrated Monitoring Systems -->
+                <li class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-2xs group hover:shadow-md transition-shadow">
+                    <a href="projects/monitoring.html" class="flex flex-col justify-between h-full">
+                        <article>
+                            <figure class="h-48 bg-slate-900 m-0 relative overflow-hidden">
+                                <img src="images/prtg-1.png" alt="Integrated Monitoring Systems" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 left-4 px-2.5 py-1 bg-white/90 border border-slate-200 text-[10px] font-bold text-slate-700 rounded uppercase tracking-wider shadow-xs">ACTIVE PRODUCTION</span>
+                            </figure>
+                            <section class="p-6">
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Integrated Monitoring Systems</h3>
+                                <p class="mt-2 text-sm text-slate-500 leading-relaxed">Real-time networking validation and cluster hardware health telemetry monitoring core matrix implementations (PRTG &amp; Grafana).</p>
+                            </section>
+                        </article>
+                        <footer class="p-6 pt-0 border-t border-slate-50 mt-4 flex justify-between items-center text-xs font-bold text-slate-400">
+                            <span>Enterprise Telemetry</span>
+                            <span class="text-blue-600 font-bold group-hover:translate-x-1 transition-transform flex items-center gap-1">View Case Study &rarr;</span>
                         </footer>
-                    </article>
+                    </a>
                 </li>
 
-                <!-- PROJECT CARD 3: DevOps CLI Tool -->
-                <li class="bg-slate-50/60 p-8 rounded-2xl border border-slate-200/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow duration-300">
-                    <article class="flex flex-col justify-between h-full">
-                        <header>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">&#128736;&#65039; Scripting</span>
-                                <span class="px-3 py-1 bg-slate-200 text-slate-700 text-xs font-bold rounded-md">Archived</span>
-                            </div>
-                            <h3 class="text-2xl font-bold text-slate-900">DevOps CLI Tool</h3>
-                            <p class="mt-4 text-base leading-relaxed text-slate-500">A proprietary internal tool for automated secrets rotation and vault management.</p>
-                        </header>
-
-                        <footer class="mt-8">
-                            <div class="flex flex-wrap gap-2 text-xs font-bold text-slate-500 mb-6">
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Python</span>
-                                <span class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg">Vault</span>
-                            </div>
-                            <a href="#" class="text-base font-bold text-blue-600 hover:text-blue-500">Documentation</a>
+                <!-- PROJECT CARD 3: VMware & Baremetal Building -->
+                <li class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-2xs group hover:shadow-md transition-shadow">
+                    <a href="projects/vmware-building.html" class="flex flex-col justify-between h-full">
+                        <article>
+                            <figure class="h-48 bg-slate-900 m-0 relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600" alt="VMware & Enterprise Server Building" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 left-4 px-2.5 py-1 bg-white/90 border border-slate-200 text-[10px] font-bold text-slate-700 rounded uppercase tracking-wider">DEPLOYED</span>
+                            </figure>
+                            <section class="p-6">
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">VMware &amp; Baremetal Building</h3>
+                                <p class="mt-2 text-sm text-slate-500 leading-relaxed">Baremetal server hardware configuration, RAID arrays setup, and VMware ESXi / vCenter virtualization cluster deployment.</p>
+                            </section>
+                        </article>
+                        <footer class="p-6 pt-0 border-t border-slate-50 mt-4 flex justify-between items-center text-xs font-bold text-slate-400">
+                            <span>Virtualization &amp; Hardware</span>
+                            <span class="text-blue-600 font-bold group-hover:translate-x-1 transition-transform flex items-center gap-1">View Case Study &rarr;</span>
                         </footer>
-                    </article>
+                    </a>
                 </li>
 
-                <!-- PROJECT CARD 4: Baremetal Server Infrastructure -->
-                <li class="bg-slate-50/60 rounded-2xl border border-slate-200/80 shadow-xs md:col-span-2 overflow-hidden flex flex-col md:flex-row hover:shadow-md transition-shadow duration-300">
-                    <article class="p-8 flex flex-col justify-between md:w-1/2">
-                        <header>
-                            <div class="flex items-center gap-2 mb-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">&#127959;&#65039; Server Deployment</span>
-                            </div>
-                            <h3 class="text-2xl font-bold text-slate-900">Baremetal Server Infrastructure</h3>
-                            <p class="mt-4 text-sm leading-relaxed text-slate-500">Provisioned and hardened 50+ baremetal servers. Responsibilities included hardware utility research, hardware compatibility analysis, physical building, and end-to-end monitoring implementation.</p>
-                        </header>
-                        <footer class="mt-6 flex gap-4 text-sm font-bold">
-                            <span class="text-blue-600 uppercase tracking-wider">Deployed</span>
-                            <a href="#" class="text-slate-500 hover:text-slate-900 flex items-center gap-1">Live Preview <span aria-hidden="true">&#8599;</span></a>
-                        </footer>
+                <!-- PROJECT CARD 4: Gamer Diary & Tech Diary Project -->
+                <li class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-2xs flex flex-col justify-between group hover:shadow-md transition-shadow">
+                    <article>
+                        <figure class="h-48 bg-slate-900 m-0 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=600" alt="Gamer & Tech Diary" class="w-full h-full object-cover opacity-70">
+                            <span class="absolute top-4 left-4 px-2.5 py-1 bg-white/90 border border-slate-200 text-[10px] font-bold text-slate-700 rounded uppercase tracking-wider">TEMPLATE</span>
+                        </figure>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Gamer &amp; Tech Diary Website Development</h3>
+                            <p class="mt-2 text-sm text-slate-500 leading-relaxed">Lead developer for the Gamer &amp; Tech Diary blog web application.</p>
+                        </div>
                     </article>
-                    <figure class="md:w-1/2 h-64 md:h-auto bg-slate-900 m-0 relative">
-                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Datacenter Server Infrastructure" class="w-full h-full object-cover opacity-80">
-                    </figure>
+                    <footer class="p-6 pt-0 border-t border-slate-50 mt-4 flex justify-between items-center text-xs font-bold text-slate-400">
+                        <span>Web Tech</span> <span class="text-blue-600 text-sm">&rarr;</span>
+                    </footer>
                 </li>
 
             </ul>
