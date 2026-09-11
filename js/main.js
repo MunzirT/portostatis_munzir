@@ -1,4 +1,6 @@
 // Header scroll behavior (hide on scroll down, shrink) + mobile menu toggle
+// Header dimuat via partials/navbar.html (js/layout.js), jadi inisialisasi
+// menunggu event "layout:ready".
 (function () {
     var lastScrollTop = 0;
     var header = document.getElementById('main-header');
@@ -6,11 +8,26 @@
     var menuToggle = document.getElementById('menu-toggle');
     var nav = document.getElementById('main-nav');
 
-    if (header && nav) {
-        window.addEventListener('scroll', function () {
-            var scrollTop = window.scrollY || document.documentElement.scrollTop;
-            if (mobileMenu && !mobileMenu.classList.contains('hidden')) return;
+    function bindHeader() {
+        header = document.getElementById('main-header');
+        mobileMenu = document.getElementById('mobile-menu');
+        menuToggle = document.getElementById('menu-toggle');
+        nav = document.getElementById('main-nav');
+        if (!header || !nav) return;
 
+        bindScroll();
+        bindMenuToggle();
+    }
+
+    function bindScroll() {
+        if (header.dataset.scrollBound) return;
+        header.dataset.scrollBound = '1';
+
+        window.addEventListener('scroll', function () {
+            var mobileMenuNow = document.getElementById('mobile-menu');
+            if (mobileMenuNow && !mobileMenuNow.classList.contains('hidden')) return;
+
+            var scrollTop = window.scrollY || document.documentElement.scrollTop;
             if (scrollTop > lastScrollTop && scrollTop > 80) {
                 header.classList.remove('top-0');
                 header.classList.add('-top-24');
@@ -31,10 +48,35 @@
         });
     }
 
-    if (menuToggle && mobileMenu) {
+    function bindMenuToggle() {
+        if (!menuToggle || mobileMenu) return;
+        if (menuToggle.dataset.toggleBound) return;
+        menuToggle.dataset.toggleBound = '1';
+        mobileMenu = document.getElementById('mobile-menu');
         menuToggle.addEventListener('click', function () {
             mobileMenu.classList.toggle('hidden');
         });
+    }
+
+    function bindMenuToggle() {
+        if (!menuToggle) return;
+        if (menuToggle.dataset.toggleBound) return;
+        mobileMenu = document.getElementById('mobile-menu');
+        if (!mobileMenu) return;
+        menuToggle.dataset.toggleBound = '1';
+        menuToggle.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+
+    function startHeader() {
+        bindHeader();
+    }
+
+    if (window.__layoutReady) {
+        startHeader();
+    } else {
+        document.addEventListener('layout:ready', startHeader);
     }
 })();
 

@@ -32,7 +32,9 @@
         applyTheme(saved || (prefersDark ? 'dark' : 'light'));
 
         document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
-            btn.classList.add('site-toggle');
+            btn.classList.add('site-toggle');            if (btn.dataset.langBound) return;
+            btn.dataset.langBound = '1';            if (btn.dataset.themeBound) return;
+            btn.dataset.themeBound = '1';
             btn.addEventListener('click', function () {
                 var isDark = document.documentElement.classList.contains('dark');
                 var next = isDark ? 'light' : 'dark';
@@ -54,6 +56,11 @@
                 originalText.set(el, el.innerHTML);
             }
             el.innerHTML = (lang === 'id') ? el.getAttribute('data-id') : originalText.get(el);
+        });
+
+        // Pertahankan penanda menu aktif (kelas Tailwind) setelah teks diganti
+        document.querySelectorAll('a[data-page].text-blue-600').forEach(function (a) {
+            a.classList.add('text-blue-600');
         });
 
         document.querySelectorAll('[data-lang-toggle]').forEach(function (btn) {
@@ -79,14 +86,20 @@
     }
 
     /* ---------- INIT ---------- */
+    var started = false;
+
     function init() {
+        if (started) return;
+        started = true;
         initTheme();
         initLang();
     }
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', init);
-    } else {
+    // Tunggu partial navbar/footer selesai dimuat agar toggle
+    // di navbar ikut terinisialisasi.
+    if (window.__layoutReady) {
         init();
+    } else {
+        document.addEventListener('layout:ready', init);
     }
 })();

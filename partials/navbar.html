@@ -1,0 +1,45 @@
+<header id="main-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-2xs">
+
+    <nav class="max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between h-20 transition-all duration-300" id="main-nav" aria-label="Main Navigation">
+
+        <a href="{{ROOT}}index.html" class="text-2xl font-bold tracking-tight text-slate-900">
+            Munzir<span class="text-blue-600">.</span>
+        </a>
+
+        <ul class="hidden md:flex items-center space-x-10 text-base font-bold text-slate-600">
+            <li><a href="{{ROOT}}index.html" data-page="index.html" data-id="Beranda" class="hover:text-slate-900 transition-colors">Home</a></li>
+            <li><a href="{{ROOT}}experience.html" data-page="experience.html" data-id="Pengalaman" class="hover:text-slate-900 transition-colors">Experience</a></li>
+            <li><a href="{{ROOT}}skills.html" data-page="skills.html" data-id="Keahlian" class="hover:text-slate-900 transition-colors">Skills</a></li>
+            <li><a href="{{ROOT}}projects.html" data-page="projects.html" data-id="Proyek" class="hover:text-slate-900 transition-colors">Projects</a></li>
+            <!-- <li><a href="{{ROOT}}contact.html" data-id="Kontak" class="hover:text-slate-900 transition-colors">Contact</a></li> -->
+        </ul>
+
+        <div class="flex items-center gap-2">
+            <div class="hidden md:block">
+                <a href="{{ROOT}}contact.html" data-id="Rekrut Saya" class="px-6 py-3 rounded-xl text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-600/20 transition-all">
+                    Hire Me
+                </a>
+            </div>
+
+            <button type="button" data-lang-toggle class="site-toggle" title="Ganti ke Bahasa Indonesia" aria-label="Ganti bahasa">ID</button>
+            <button type="button" data-theme-toggle class="site-toggle" title="Dark mode" aria-label="Ganti mode gelap/terang">&#9789;&#65039;</button>
+
+            <button id="menu-toggle" class="md:hidden p-2 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 font-bold cursor-pointer">
+                &#9776;
+            </button>
+        </div>
+
+    </nav>
+
+    <menu id="mobile-menu" class="hidden max-w-7xl mx-auto px-4 sm:px-8 pb-6 flex flex-col space-y-4 text-base font-bold text-slate-700 border-t border-slate-100 pt-4 md:hidden">
+        <li><a href="{{ROOT}}index.html" data-page="index.html" data-id="Beranda">Home</a></li>
+        <li><a href="{{ROOT}}experience.html" data-page="experience.html" data-id="Pengalaman">Experience</a></li>
+        <li><a href="{{ROOT}}skills.html" data-page="skills.html" data-id="Keahlian">Skills</a></li>
+        <li><a href="{{ROOT}}projects.html" data-page="projects.html" data-id="Proyek">Projects</a></li>
+        <!-- <li><a href="{{ROOT}}contact.html" data-id="Kontak">Contact</a></li> -->
+        <li class="pt-2">
+            <a href="{{ROOT}}contact.html" data-id="Rekrut Saya" class="block text-center w-full py-3 rounded-xl bg-blue-600 text-white">Hire Me</a>
+        </li>
+    </menu>
+
+</header>
