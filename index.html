@@ -8,21 +8,26 @@
     <link rel="stylesheet" href="css/custom.css">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased font-sans">
+    <div class="bg-mesh">
+        <div class="mesh-blob w-[600px] h-[600px] bg-blue-500 top-[-10%] left-[-10%]" style="animation-delay: 0s"></div>
+        <div class="mesh-blob w-[500px] h-[500px] bg-emerald-500 bottom-[-10%] right-[-10%]" style="animation-delay: 2s"></div>
+        <div class="mesh-blob w-[400px] h-[400px] bg-purple-500 top-[30%] left-[60%]" style="animation-delay: 4s"></div>
+    </div>
     <header id="main-header"></header>
 
     <main class="pt-24 min-h-[calc(100vh-10rem)]">
 
         <!-- 1. HERO PROFILE SECTION -->
-        <section class="bg-white pt-24 pb-16 px-4 sm:px-8 relative z-10">
+        <section class="bg-white pt-24 pb-16 px-4 sm:px-8 relative z-10" data-reveal data-reveal-delay-1>
             <div class="max-w-7xl mx-auto grid gap-12 md:grid-cols-5 items-center">
 
                 <!-- Left Info Headline -->
-                <article class="md:col-span-3 text-left">
+                <article class="md:col-span-3 text-left" data-reveal data-reveal-delay-2>
                     <span class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-base font-bold bg-blue-50 text-blue-600 border border-blue-100 uppercase tracking-wider mb-6">
                         <span class="w-3 h-3 rounded-full bg-blue-500 animate-pulse"></span>
                         <span data-id="Tersedia untuk Proyek Baru">Available for New Projects</span>
                     </span>
-                    <h1 class="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                    <h1 class="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight text-gradient">
                         <span data-id="Munzir &mdash; Profesional <br> System Engineer">Munzir &mdash; Professional <br> System Engineer</span>
                     </h1>
                     <p class="mt-6 text-xl sm:text-2xl text-slate-500 leading-relaxed max-w-2xl" data-id="Kombinasi antara operasional infrastruktur langsung di lapangan, dengan pengetahuan solusi cloud dan manajemen konfigurasi mendalam untuk menghasilkan arsitektur optimasi end-to-end yang masif.">
@@ -35,9 +40,9 @@
                 </article>
 
                 <!-- Right Visual Component -->
-                <article class="md:col-span-2 bg-slate-50/50 rounded-3xl border border-slate-200/80 shadow-2xs overflow-hidden flex flex-col justify-between min-h-[340px] group hover:shadow-md transition-all duration-300">
+                <article class="md:col-span-2 bg-slate-50/50 rounded-3xl border border-slate-200/80 shadow-2xs overflow-hidden flex flex-col justify-between min-h-[340px] group hover:shadow-md transition-all duration-300" data-reveal data-reveal-delay-3>
 
-                    <figure class="h-72 bg-slate-100 relative overflow-hidden m-0 flex items-center justify-center border-b border-slate-100">
+                    <figure class="hero-figure h-72 bg-slate-100 relative overflow-hidden m-0 flex items-center justify-center border-b border-slate-100">
                         <img src="images/munzir-photo.png"
                              alt="Foto Munzir Tamam"
                              class="w-full h-full object-cover object-[center_38%]">
@@ -308,11 +313,11 @@
         </section>
 
         <!-- 5. LET'S COLLABORATE SECTION -->
-        <!-- <section class="py-24 bg-white border-t border-slate-100">
+        <section class="py-24 bg-white border-t border-slate-100" data-reveal data-reveal-delay-2>
             <div class="max-w-7xl mx-auto px-4 sm:px-8 grid gap-16 md:grid-cols-2 items-start">
 
                 <article>
-                    <h2 class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">Let's Collaborate</h2>
+                    <h2 class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl text-gradient">Let's Collaborate</h2>
                     <p class="mt-4 text-lg text-slate-500 leading-relaxed max-w-xl">Reach out with system project analysis demands or infrastructure operations consulting queries. I will react to configuration requests immediately.</p>
                     <address class="mt-10 not-italic space-y-4 text-base font-bold text-slate-700">
                         <p class="flex items-center gap-3"><span>&#9993;&#65039;</span> <a href="mailto:munzirt07@gmail.com" class="hover:text-blue-600">munzirt07@gmail.com</a></p>
@@ -342,7 +347,7 @@
             </div>
         </section>
 
-    </main> -->
+    </main>
 
     <footer></footer>
 

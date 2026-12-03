@@ -80,6 +80,40 @@
     }
 })();
 
+// Scroll reveal — elemen [data-reveal] muncul saat masuk viewport
+(function () {
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('revealed');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('[data-reveal]').forEach(function (el) {
+        observer.observe(el);
+    });
+})();
+
+// Hero photo tilt — mengikuti gerakan mouse secara halus
+(function () {
+    var figure = document.querySelector('.hero-figure');
+    var img = figure && figure.querySelector('img');
+    if (!figure || !img) return;
+
+    figure.addEventListener('mousemove', function (e) {
+        var rect = figure.getBoundingClientRect();
+        var x = (e.clientX - rect.left) / rect.width - 0.5;
+        var y = (e.clientY - rect.top) / rect.height - 0.5;
+        img.style.transform = 'rotateX(' + (-y * 6) + 'deg) rotateY(' + (x * 6) + 'deg) scale(1.02)';
+    });
+
+    figure.addEventListener('mouseleave', function () {
+        img.style.transform = 'none';
+    });
+})();
+
 // Generic image slider (replaces the previous Alpine.js x-data sliders)
 (function () {
     var sliders = document.querySelectorAll('[data-slider]');
